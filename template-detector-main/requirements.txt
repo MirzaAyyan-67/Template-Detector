@@ -1,0 +1,6 @@
+pandas
+openpyxl
+python-docx
+pdfplumber
+streamlit
+reportlab
